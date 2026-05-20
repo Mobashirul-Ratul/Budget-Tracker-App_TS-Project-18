@@ -1,0 +1,79 @@
+*{
+  font-family:Roboto;
+}
+
+
+#user_input{
+  background-color:#b3094a;
+  width: 50%;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+#user_input  h3{
+  color: bisque;
+}
+#user_input  h1{
+  color: rgb(242, 188, 122);
+}
+div input{
+  padding: 7px; 
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+#startBudgetbtn{
+  padding: 10px;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: rgb(242, 145, 26);
+ 
+}
+
+
+
+#input{
+  background-color: #D02752;
+  padding: 20px;
+  width: 50%;
+  color: bisque;
+  text-align: center;
+  
+}
+
+#result input{
+  margin: 10px;
+  padding: 5px;
+  
+}
+#result label{
+font-size: 20px;
+}
+#button_div{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  
+}
+#button_div button{
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+  background-color: rgb(242, 145, 26);
+  font-weight: 600;
+}
+
+#display{
+  background-color:#111F35;
+  color: bisque;
+  width: 50%;
+  padding: 20px;
+  text-align: justify;
+  font-size: 17px;
+}
